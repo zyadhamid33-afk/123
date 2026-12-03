@@ -1,0 +1,1 @@
+Trigger Android build workflow after adding the complete app source.
